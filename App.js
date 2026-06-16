@@ -65,7 +65,7 @@ export default function App() {
     setPh(null);
     setStatus('');
     addLog('GET_REQ', 'Efetuando requisição GET para o ESP32 (http://192.168.1.150/ph)...');
-
+//
     setTimeout(() => {
       let valorSimulado;
       if (selectedEnv === 'Piscicultura') {
